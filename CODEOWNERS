@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @sleelamadhav90-ai
+/src/backend/database.py      @sleelamadhav90-ai
+/src/backend/routers/auth.py  @sleelamadhav90-ai
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @sleelamadhav90-ai
